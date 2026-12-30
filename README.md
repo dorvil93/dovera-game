@@ -1,5 +1,3 @@
-# משמרת
+# The game has moved
 
-Browser game: food deliveries on a scooter in Tel Aviv. This repository holds only the built game.
-
-Map data © OpenStreetMap contributors (ODbL). Textures, HDRIs and props: Poly Haven and ambientCG (CC0). Restaurants, characters and the courier brand are fictional.
+It is now "מאה אחוז" by LEVER GAMES, at https://dorvil93.github.io/lever-game/ (repository: dorvil93/lever-game). This address only sends visitors on, with a friend's room link kept whole.
